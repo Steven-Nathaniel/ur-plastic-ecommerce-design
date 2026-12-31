@@ -52,5 +52,3 @@ Kelas utama: User, Login, ShoppingCart, Produk, Order, dan Payment.
 ## Tools
 
 UML · Use Case Diagram · Activity Diagram · Class Diagram · SDLC
-
-> Data pribadi anggota tim (nama, NIM) tidak disertakan di repositori ini.
